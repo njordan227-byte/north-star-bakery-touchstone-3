@@ -22,11 +22,14 @@
 <main>
  <section>
    <h2>Our Daily Menu</h2>
+  <p id="favorites-summary">No saved favorites yet.</p>
    <p>Every loaf, pastry, and cake is mixed and baked from scratch each morning at North Star Bakery. Stop by early for the best selection, or visit our Contact page to request a custom pre-order.</p>
   </section>
   <figure>
+ 
   <img src="bakery-signature-loaf_c.png" alt="Crusty round sourdough loaf sliced on a wooden board">
   <figcaption>Our Signature Country Sourdough-fermented overnight for a crisp crust and a soft, tangy center.</figcaption>
+    <button type="button" data-favorite-id="sourdough">Save Favorite</button>
   </figure>
   
   <section>
@@ -56,9 +59,10 @@
   </ul>
 </section>
 </main>
-
+     
  <footer>
     <p>&copy; 2026 North Star Bakery</p>
   </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>
